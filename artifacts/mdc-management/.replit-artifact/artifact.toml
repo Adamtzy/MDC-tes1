@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "MDC Management"
+version = "1.0.0"
+id = "artifacts/mdc-management"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25336
+
+[services.development]
+run = "pnpm --filter @workspace/mdc-management run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/mdc-management", "run", "build" ]
+publicDir = "artifacts/mdc-management/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25336"
+BASE_PATH = "/"

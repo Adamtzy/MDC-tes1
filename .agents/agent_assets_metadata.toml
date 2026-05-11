@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "hBym6MbaC3SYDXGRqgsss"
+uri = "file://artifacts/mdc-management/src/assets/images/hero.png"
+type = "image"
+title = "Hero beauty reviewer portrait"
+
+[[generated]]
+id = "dPkKgbemLZ1Yp8BkkTpfP"
+uri = "file://artifacts/mdc-management/src/assets/images/skincare.png"
+type = "image"
+title = "Luxury skincare flatlay"
+
+[[generated]]
+id = "cI9yZDcrb2Cp78vc2mTJw"
+uri = "file://artifacts/mdc-management/src/assets/images/makeup.png"
+type = "image"
+title = "High-end makeup swatches"

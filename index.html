@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MDC Management — Beauty Talent Review Agency. Menghubungkan brand skincare dan makeup dengan reviewer berbakat yang memiliki passion tinggi dan visual estetik." />
+  <title>MDC Management — Beauty Talent Review Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="logo" data-testid="logo">
+        <span class="logo-accent">MDC</span><span class="logo-main">MANAGEMENT</span>
+        <span class="logo-sub">Beauty Talent Review Agency</span>
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#specialization" class="nav-link">Specialization</a>
+        <a href="#brands" class="nav-link">For Brands</a>
+        <a href="#contact" class="nav-btn" data-testid="nav-contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" data-testid="button-hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Beauty Reviewer" class="hero-img" id="hero-parallax" />
+      <div class="hero-overlay-v"></div>
+      <div class="hero-overlay-h"></div>
+    </div>
+    <div class="container hero-content reveal">
+      <div class="hero-eyebrow">
+        <span class="eyebrow-line"></span>
+        <span class="eyebrow-text">Beauty Talent Review Agency</span>
+      </div>
+      <h1 class="hero-headline">
+        Mencerahkan Brand Anda<br />
+        <em class="headline-accent">Melalui Review</em><br />
+        yang Jujur dan Memukau
+      </h1>
+      <p class="hero-sub">
+        Kami menghadirkan wajah-wajah terpilih yang berbicara dengan kulit mereka — autentik, estetik, dan penuh dampak.
+      </p>
+      <div class="hero-cta">
+        <a href="#brands" class="btn btn-primary" data-testid="cta-glow">Let's Glow Together</a>
+        <a href="#contact" class="btn btn-outline" data-testid="cta-quote">Get a Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR BEAUTY STANDARDS -->
+  <section class="standards section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Standar Kecantikan Kami</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="standards-grid">
+
+        <div class="standard-card reveal" data-delay="0">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z"/></svg>
+          </div>
+          <h3 class="card-title">Kualitas Kulit</h3>
+          <span class="card-subtitle">Skin Quality</span>
+          <p class="card-desc">Kami mengkurasi reviewer dengan kondisi kulit yang sehat, terawat, dan fotogenik — karena kulit yang baik adalah kanvas terbaik.</p>
+        </div>
+
+        <div class="standard-card reveal" data-delay="150">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg>
+          </div>
+          <h3 class="card-title">Kejujuran Review</h3>
+          <span class="card-subtitle">Review Honesty</span>
+          <p class="card-desc">Setiap ulasan mencerminkan pengalaman nyata. Tidak ada hype yang berlebihan — hanya narasi yang membangun kepercayaan.</p>
+        </div>
+
+        <div class="standard-card reveal" data-delay="300">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.347a1.125 1.125 0 0 1 0 1.972l-11.54 6.347a1.125 1.125 0 0 1-1.667-.986V5.653Z"/></svg>
+          </div>
+          <h3 class="card-title">Produksi HD</h3>
+          <span class="card-subtitle">HD Production</span>
+          <p class="card-desc">Setiap konten direkam dalam resolusi tinggi dengan pencahayaan sinematik. Visual yang memukau, pesan yang tersampaikan.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALIZATION -->
+  <section class="specialization section" id="specialization">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title-lg">Spesialisasi Kami</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="spec-row reveal" data-delay="0">
+        <div class="spec-image">
+          <div class="spec-overlay"></div>
+          <img src="images/skincare.png" alt="Skincare Review" loading="lazy" />
+        </div>
+        <div class="spec-content">
+          <span class="spec-track">Focus Track 01</span>
+          <h3 class="spec-title">Skincare Review</h3>
+          <p class="spec-desc">Focus on ingredients transparency &amp; before-after results. We break down formulations and document genuine skin transformations over time.</p>
+          <ul class="spec-list">
+            <li><span class="dot"></span>Ingredients Analysis</li>
+            <li><span class="dot"></span>Before &amp; After Documentation</li>
+            <li><span class="dot"></span>Skin Type Matching</li>
+            <li><span class="dot"></span>Long-term Testing</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="spec-row spec-row-reverse reveal" data-delay="0">
+        <div class="spec-content">
+          <span class="spec-track">Focus Track 02</span>
+          <h3 class="spec-title">Makeup Review</h3>
+          <p class="spec-desc">Focus on swatches &amp; durability. We demonstrate true-to-life colors, full-day wear tests, and flawless application techniques under cinematic lighting.</p>
+          <ul class="spec-list">
+            <li><span class="dot"></span>True-to-Life Swatches</li>
+            <li><span class="dot"></span>Full-day Wear Test</li>
+            <li><span class="dot"></span>Shade Range Coverage</li>
+            <li><span class="dot"></span>Application Technique</li>
+          </ul>
+        </div>
+        <div class="spec-image">
+          <div class="spec-overlay"></div>
+          <img src="images/makeup.png" alt="Makeup Review" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BRAND PARTNERSHIP -->
+  <section class="brands section" id="brands">
+    <div class="container">
+      <div class="brands-inner reveal">
+        <h2 class="section-title">Partner Bersama Kami</h2>
+        <p class="brands-italic">Saatnya brand Anda bersinar di tangan yang tepat.</p>
+        <p class="brands-desc">
+          Kami membuka kesempatan bagi brand skincare dan makeup untuk berkolaborasi melalui PR Package dan kampanye peluncuran produk. Dari unboxing yang memukau hingga review mendalam — kami menghadirkan konten yang bukan sekadar iklan, melainkan sebuah pengalaman.
+        </p>
+        <div class="brands-features">
+          <div class="brand-feature reveal" data-delay="0">PR Package Distribution</div>
+          <div class="brand-feature reveal" data-delay="100">Product Launch Campaigns</div>
+          <div class="brand-feature reveal" data-delay="200">Dedicated Review Series</div>
+          <div class="brand-feature reveal" data-delay="300">Multi-Platform Content</div>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-lg" data-testid="btn-brief">
+          Kirim Brief Anda
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY MDC -->
+  <section class="why section" id="services">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-intro reveal">
+          <h2 class="section-title">Why MDC</h2>
+          <div class="divider divider-left"></div>
+          <p class="why-sub">We don't just connect brands with reviewers. We curate experiences, guarantee aesthetic excellence, and deliver measurable impact for luxury beauty brands.</p>
+        </div>
+        <div class="why-reasons">
+          <div class="reason reveal" data-delay="0">
+            <span class="reason-num">01</span>
+            <h4 class="reason-title">Curated Talent Network</h4>
+            <p class="reason-desc">Access to highly vetted reviewers with proven expertise, flawless skin canvases, and genuine passion for beauty.</p>
+          </div>
+          <div class="reason reveal" data-delay="100">
+            <span class="reason-num">02</span>
+            <h4 class="reason-title">Guaranteed Aesthetic</h4>
+            <p class="reason-desc">Every piece of content meets our strict editorial standards for lighting, clarity, composition, and mood.</p>
+          </div>
+          <div class="reason reveal" data-delay="200">
+            <span class="reason-num">03</span>
+            <h4 class="reason-title">Authentic Engagement</h4>
+            <p class="reason-desc">Our talents cultivate deep trust with their audiences, translating to meaningful interactions and conversions.</p>
+          </div>
+          <div class="reason reveal" data-delay="300">
+            <span class="reason-num">04</span>
+            <h4 class="reason-title">Measurable Results</h4>
+            <p class="reason-desc">Data-driven campaign tracking to ensure your product launch or review series hits its performance metrics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-cta reveal">
+        <h2 class="footer-headline">Siap untuk membuat brand Anda bersinar?</h2>
+        <div class="footer-btns">
+          <a href="#brands" class="btn btn-primary btn-lg" data-testid="footer-cta-glow">Let's Glow Together</a>
+          <a href="#contact" class="btn btn-outline btn-lg" data-testid="footer-cta-quote">Get a Quote</a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <div class="footer-logo">
+          <span class="logo-accent">MDC</span><span class="logo-main">MANAGEMENT</span>
+        </div>
+        <p class="footer-tagline">Where Beauty Meets Authenticity</p>
+        <p class="footer-copy">&copy; <span id="year"></span> MDC Management. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
